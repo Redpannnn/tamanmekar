@@ -1,0 +1,2 @@
+Letakkan file lagu kamu di folder ini dengan nama song.mp3
+Lalu isi song.file di index.html dengan: assets/audio/song.mp3
